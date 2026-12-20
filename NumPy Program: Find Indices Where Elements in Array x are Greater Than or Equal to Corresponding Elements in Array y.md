@@ -14,7 +14,7 @@ To write a Python program using **NumPy** that finds the indices where elements 
 
 ## 🧾 Program
 
-
+```
 import numpy as np
 
 x = np.array([10, 20, 30, 40, 50])
@@ -23,7 +23,7 @@ y = np.array([15, 20, 25, 35, 60])
 indices = np.where(x >= y)
 
 print("Indices:", indices[0])
-
+```
 ## Output
 
 <img width="1908" height="425" alt="image" src="https://github.com/user-attachments/assets/125d0808-6a5e-484e-bce9-d2d822195347" />
